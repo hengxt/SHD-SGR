@@ -2,7 +2,7 @@
 
 本项目最初是对以下开创性论文提出的声源定位算法进行忠实复现：
 
-> M. Cobos, M. Pezzoli, F. Antonacci, 和 A. Sarti, "基于球谐域低秩近似的声源定位方法", 收录于*ICASSP 2023 - IEEE国际声学、语音与信号处理会议*, pp. 1-5.
+> M. Cobos, M. Pezzoli, F. Antonacci, and A. Sarti, "Acoustic source localization in the spherical harmonics domain exploiting low-rank approximations," in *ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)*, pp. 1-5.
 
 在复现并测试**SHD-LRA（低秩近似）**框架的过程中，我发现了一个实际性能瓶颈：定位精度与计算成本之间的权衡问题。本项目通过引入高效的**亚网格优化（SGR）**模块对原始研究进行了扩展。
 
