@@ -1,6 +1,6 @@
 # 高效声源定位：SHD-LRA算法的复现与增强
 
-本项目最初是对以下开创性论文提出的声源定位算法进行忠实复现：
+本项目最初是对以下论文提出的声源定位算法进行复现：
 
 > M. Cobos, M. Pezzoli, F. Antonacci, and A. Sarti, "Acoustic source localization in the spherical harmonics domain exploiting low-rank approximations," in *ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)*, pp. 1-5.
 
